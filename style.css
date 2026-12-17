@@ -1,0 +1,168 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101827;
+  color: #e5eaf2;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Noto Sans JP",
+    sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  width: min(720px, 92%);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #3478f6;
+  color: white;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+h1 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #8d9bb0;
+  font-size: 13px;
+}
+
+.panel {
+  margin-bottom: 20px;
+  padding: 28px;
+  border: 1px solid #29364a;
+  border-radius: 16px;
+  background: #182438;
+}
+
+.tag {
+  color: #70a5ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+h2 {
+  margin: 8px 0 12px;
+  font-size: 20px;
+}
+
+p {
+  color: #b7c2d2;
+}
+
+.data-list {
+  padding-left: 22px;
+  color: #d2dbea;
+}
+
+.data-list li {
+  margin: 7px 0;
+}
+
+.notice {
+  margin-top: 24px;
+  padding: 16px;
+  border-left: 3px solid #3478f6;
+  border-radius: 6px;
+  background: #202f46;
+}
+
+.notice strong {
+  color: #8db7ff;
+}
+
+.notice p {
+  margin: 4px 0 14px;
+}
+
+.notice p:last-child {
+  margin-bottom: 0;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 24px 0;
+  cursor: pointer;
+}
+
+.consent input {
+  width: 18px;
+  height: 18px;
+  margin-top: 5px;
+  accent-color: #3478f6;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #3478f6;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #2564d8;
+}
+
+button:disabled {
+  background: #46546a;
+  color: #9ba8bb;
+  cursor: not-allowed;
+}
+
+.status {
+  min-height: 24px;
+  margin-bottom: 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer {
+  margin-top: 32px;
+  color: #718096;
+  text-align: center;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 28px 0;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+}
