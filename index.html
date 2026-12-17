@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>ClientLogger</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo">CL</div>
+      <div>
+        <h1>ClientLogger</h1>
+        <p class="subtitle">Client Information Logger</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <span class="tag">INFORMATION</span>
+      <h2>データ収集について</h2>
+      <p>
+        このページでは、同意をいただいた場合に限り、
+        以下の情報をサーバーへ送信します。
+      </p>
+
+      <ul class="data-list">
+        <li>IPアドレス（サーバー側で取得できる場合）</li>
+        <li>ブラウザのUser-Agent</li>
+        <li>ブラウザの言語設定</li>
+        <li>タイムゾーン</li>
+        <li>画面サイズ</li>
+        <li>アクセスしたページのパス</li>
+      </ul>
+
+      <div class="notice">
+        <strong>利用目的</strong>
+        <p>アクセス状況の記録・分析およびシステムの動作確認。</p>
+        <strong>保存期間</strong>
+        <p>管理者が定めた期間内で保存し、期間終了後に削除します。</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>データ送信</h2>
+      <p>
+        内容を確認したうえで、送信に同意する場合のみ
+        チェックを入れてください。
+      </p>
+
+      <label class="consent">
+        <input type="checkbox" id="consent">
+        <span>上記の内容を確認し、データ送信に同意します。</span>
+      </label>
+
+      <button id="sendButton" disabled>
+        データを送信する
+      </button>
+
+      <p id="status" class="status" aria-live="polite">
+        同意すると送信できます。
+      </p>
+    </section>
+
+    <footer>
+      <p>ClientLogger · Version 1.0.0</p>
+    </footer>
+  </main>
+</body>
+</html>
